@@ -1,10 +1,10 @@
 {
   "server": {
-    "version": "1.7.1",
-    "file": "server/1.7.1/server-1.7.1.pack",
-    "sha256": "1565ce3934034f5bc7a6ae3fa0e9720774047449b1d3fc8f21dc3786a1ec2046",
-    "size": 2947957,
-    "notes": "Tên phần mềm là NeoBusiness (Powered by NEOWORLD): icon bong bóng đỏ mới, màu đỏ. Sửa tên ở bản 1.7.0. Tài khoản, dữ liệu và địa chỉ giữ nguyên.",
+    "version": "1.8.0",
+    "file": "server/1.8.0/server-1.8.0.pack",
+    "sha256": "d7177d17da7e8f3cf3787e140b0fc5457ed32e2dc2af5e3939ea38c45b028d6e",
+    "size": 2971942,
+    "notes": "Chấm công tạm cất, mục đó thành Đơn từ. Phần tiền (thu chi, lương) tạm ẩn khi chạy thử; có sẵn sổ Thu chi đơn giản. Ban lãnh đạo kết nối được Claude làm Giám đốc AI (Cài đặt người dùng → Giám đốc AI, địa chỉ <máy chủ>/mcp).",
     "date": "2026-12-02"
   },
   "shell": {
