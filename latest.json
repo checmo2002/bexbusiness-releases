@@ -1,11 +1,11 @@
 {
   "server": {
-    "version": "1.6.6",
-    "file": "server/1.6.6/server-1.6.6.pack",
-    "sha256": "da97b662c7b7b7452a4c26850afa5cd639c8be8f8f74eb8d3f388c22cfe2d68e",
-    "size": 2711916,
-    "notes": "Tải app Windows nhanh hơn: bộ cài có địa chỉ theo phiên bản để Cloudflare giữ bản sao gần người dùng; hỗ trợ tải tiếp khi rớt mạng.",
-    "date": "2026-11-26"
+    "version": "1.7.0",
+    "file": "server/1.7.0/server-1.7.0.pack",
+    "sha256": "ead947058efdbc1ceed40839648ed3bd7b20a39e49c1c21b6bec880cc3c95b0b",
+    "size": 2998471,
+    "notes": "BexBusiness đổi tên thành NEOWORLD: tên, logo và màu đỏ mới trên web, trang giới thiệu, email và thông báo. Tài khoản, dữ liệu và địa chỉ giữ nguyên.",
+    "date": "2026-12-02"
   },
   "shell": {
     "version": "1.4.1",
