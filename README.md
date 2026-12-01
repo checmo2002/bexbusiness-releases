@@ -1,6 +1,6 @@
-# NEOWORLD (trước đây BexBusiness) · bản cập nhật
+# NeoBusiness (trước đây BexBusiness, Powered by NEOWORLD) · bản cập nhật
 
-Repo này chỉ chứa các bản cập nhật của app **NEOWORLD** (trước đây BexBusiness; bộ cài Windows vẫn tên `BexBusiness-Setup`) để app Windows tự kiểm tra và tải về. Không chứa mã nguồn.
+Repo này chỉ chứa các bản cập nhật của app **NeoBusiness** (trước đây BexBusiness, Powered by NEOWORLD; bộ cài Windows vẫn tên `BexBusiness-Setup`) để app Windows tự kiểm tra và tải về. Không chứa mã nguồn.
 
 - `latest.json`: thông tin bản mới nhất (phiên bản, đường dẫn, mã kiểm tra SHA-256)
 - `server/<phiên bản>/`: gói máy chủ + giao diện (nhỏ, cập nhật thường xuyên)

@@ -1,10 +1,10 @@
 {
   "server": {
-    "version": "1.7.0",
-    "file": "server/1.7.0/server-1.7.0.pack",
-    "sha256": "ead947058efdbc1ceed40839648ed3bd7b20a39e49c1c21b6bec880cc3c95b0b",
-    "size": 2998471,
-    "notes": "BexBusiness đổi tên thành NEOWORLD: tên, logo và màu đỏ mới trên web, trang giới thiệu, email và thông báo. Tài khoản, dữ liệu và địa chỉ giữ nguyên.",
+    "version": "1.7.1",
+    "file": "server/1.7.1/server-1.7.1.pack",
+    "sha256": "1565ce3934034f5bc7a6ae3fa0e9720774047449b1d3fc8f21dc3786a1ec2046",
+    "size": 2947957,
+    "notes": "Tên phần mềm là NeoBusiness (Powered by NEOWORLD): icon bong bóng đỏ mới, màu đỏ. Sửa tên ở bản 1.7.0. Tài khoản, dữ liệu và địa chỉ giữ nguyên.",
     "date": "2026-12-02"
   },
   "shell": {
