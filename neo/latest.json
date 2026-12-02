@@ -1,10 +1,10 @@
 {
   "server": {
-    "version": "1.0.0",
-    "file": "server/1.0.0/server-1.0.0.pack",
-    "sha256": "c5babf92ce1ccd8c30aa41fab8de769167ae6436f8f278de11e7540fa290686b",
-    "size": 2990660,
-    "notes": "NeoBusiness 1.0.0: bản đầu tiên cho nội bộ NEOWORLD",
+    "version": "1.1.0",
+    "file": "server/1.1.0/server-1.1.0.pack",
+    "sha256": "bb3bac95e7f3d10e53a91cf70ef8fbe11aaec68a4d1d81a2c238b28a87e20c02",
+    "size": 3004245,
+    "notes": "Neox: trợ lý điều hành AI (chia việc theo quy trình, tóm tắt sáng, nhắc việc)",
     "date": "2026-12-02"
   },
   "shell": {
