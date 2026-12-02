@@ -1,0 +1,22 @@
+{
+  "server": {
+    "version": "1.0.0",
+    "file": "server/1.0.0/server-1.0.0.pack",
+    "sha256": "c5babf92ce1ccd8c30aa41fab8de769167ae6436f8f278de11e7540fa290686b",
+    "size": 2990660,
+    "notes": "NeoBusiness 1.0.0: bản đầu tiên cho nội bộ NEOWORLD",
+    "date": "2026-12-02"
+  },
+  "shell": {
+    "version": "1.0.0",
+    "parts": [
+      "shell/1.0.0/NeoBusiness-Setup-1.0.0.exe.001",
+      "shell/1.0.0/NeoBusiness-Setup-1.0.0.exe.002",
+      "shell/1.0.0/NeoBusiness-Setup-1.0.0.exe.003"
+    ],
+    "sha256": "51a40278fb2f52ba39309313ed8ecc2509448da748ea2189ee5a9454032b8ea2",
+    "size": 113448872,
+    "notes": "NeoBusiness 1.0.0: bản đầu tiên cho nội bộ NEOWORLD",
+    "date": "2026-12-02"
+  }
+}
