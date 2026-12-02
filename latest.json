@@ -1,10 +1,10 @@
 {
   "server": {
-    "version": "1.8.0",
-    "file": "server/1.8.0/server-1.8.0.pack",
-    "sha256": "d7177d17da7e8f3cf3787e140b0fc5457ed32e2dc2af5e3939ea38c45b028d6e",
-    "size": 2971942,
-    "notes": "Chấm công tạm cất, mục đó thành Đơn từ. Phần tiền (thu chi, lương) tạm ẩn khi chạy thử; có sẵn sổ Thu chi đơn giản. Ban lãnh đạo kết nối được Claude làm Giám đốc AI (Cài đặt người dùng → Giám đốc AI, địa chỉ <máy chủ>/mcp).",
+    "version": "1.8.1",
+    "file": "server/1.8.1/server-1.8.1.pack",
+    "sha256": "0d3312c13ae79adbac7404cd8f7ba03c179bc8eeeec162ed59e0f495d9260d05",
+    "size": 2979653,
+    "notes": "Dòng \"Powered by\" dùng logo chữ NE∞ORLD thay cho chữ NEOWORLD (màn đăng nhập, cuối thanh bên, chân trang giới thiệu), tự đổi bản tối/sáng.",
     "date": "2026-12-02"
   },
   "shell": {
