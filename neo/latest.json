@@ -1,10 +1,10 @@
 {
   "server": {
-    "version": "1.1.0",
-    "file": "server/1.1.0/server-1.1.0.pack",
-    "sha256": "bb3bac95e7f3d10e53a91cf70ef8fbe11aaec68a4d1d81a2c238b28a87e20c02",
-    "size": 3004245,
-    "notes": "Neox: trợ lý điều hành AI (chia việc theo quy trình, tóm tắt sáng, nhắc việc)",
+    "version": "1.1.1",
+    "file": "server/1.1.1/server-1.1.1.pack",
+    "sha256": "7bb2fd9257951a0bc5ff6ff855829dd23079e3a4a21d867039248582f3046c2a",
+    "size": 3005684,
+    "notes": "Neox tiết kiệm hơn: bộ nhớ đệm Claude, theo dõi chi phí tháng",
     "date": "2026-12-02"
   },
   "shell": {
