@@ -1,10 +1,10 @@
 {
   "server": {
-    "version": "1.8.1",
-    "file": "server/1.8.1/server-1.8.1.pack",
-    "sha256": "0d3312c13ae79adbac7404cd8f7ba03c179bc8eeeec162ed59e0f495d9260d05",
-    "size": 2979653,
-    "notes": "Dòng \"Powered by\" dùng logo chữ NE∞ORLD thay cho chữ NEOWORLD (màn đăng nhập, cuối thanh bên, chân trang giới thiệu), tự đổi bản tối/sáng.",
+    "version": "1.8.2",
+    "file": "server/1.8.2/server-1.8.2.pack",
+    "sha256": "ee9c250a76fe60efd952e40547c35aa1a090c6d41a7f8a5529cc78dc65e57ceb",
+    "size": 2979304,
+    "notes": "Logo chữ NE∞ORLD chỉ ở dòng \"Powered by\" trong app (màn đăng nhập, cuối thanh bên); chân trang trang giới thiệu/điều khoản/tải app trở lại chữ NEOWORLD.",
     "date": "2026-12-02"
   },
   "shell": {
