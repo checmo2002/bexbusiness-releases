@@ -1,10 +1,10 @@
 {
   "server": {
-    "version": "1.4.0",
-    "file": "server/1.4.0/server-1.4.0.pack",
-    "sha256": "fd859fc26c3e72b99eb318974a586e5095bfce7139c68fd8df85d8aef35b8532",
-    "size": 3028501,
-    "notes": "Phòng thoại: chia sẻ màn hình kèm âm thanh, thanh âm lượng; chỉnh âm lượng / tắt tiếng từng người; nhiều màn hình chọn màn lớn; bảng điều hành phòng họp; TURN Cloudflare",
+    "version": "1.4.1",
+    "file": "server/1.4.1/server-1.4.1.pack",
+    "sha256": "f8c86264b703917076564ad30a0d04fe53ba6f769be3e056a57d2e4cb0f245e9",
+    "size": 3028606,
+    "notes": "Cho app NeoBusiness mới (Flutter) nối thời gian thực",
     "date": "2026-12-05"
   },
   "shell": {
