@@ -1,10 +1,10 @@
 {
   "server": {
-    "version": "1.2.2",
-    "file": "server/1.2.2/server-1.2.2.pack",
-    "sha256": "2523abe2836363f71bad62f988b39a45b06c16c83f76984f84d34847b611bbd3",
-    "size": 3008969,
-    "notes": "Phòng thoại: thẻ cá nhân nở rộng và phát sáng xanh khi đã kết nối",
+    "version": "1.3.0",
+    "file": "server/1.3.0/server-1.3.0.pack",
+    "sha256": "a3c2e754362005ee2dd96f220507d8390eddfcba213b587ea2271d59d9f873d1",
+    "size": 3010288,
+    "notes": "Trang giãn theo màn hình rộng (2 cột), không còn thanh cuộn ngang ở bất cứ đâu",
     "date": "2026-12-04"
   },
   "shell": {
