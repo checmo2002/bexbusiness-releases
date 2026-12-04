@@ -1,10 +1,10 @@
 {
   "server": {
-    "version": "1.3.0",
-    "file": "server/1.3.0/server-1.3.0.pack",
-    "sha256": "a3c2e754362005ee2dd96f220507d8390eddfcba213b587ea2271d59d9f873d1",
-    "size": 3010288,
-    "notes": "Trang giãn theo màn hình rộng (2 cột), không còn thanh cuộn ngang ở bất cứ đâu",
+    "version": "1.3.1",
+    "file": "server/1.3.1/server-1.3.1.pack",
+    "sha256": "a638f1ae9cff4aabf668e1ddcb4c0b65db0f093b1f5c8d1641e8ae7f5ddc900f",
+    "size": 3010988,
+    "notes": "Danh sách thành viên trên điện thoại: vuốt từ phải sang hoặc bấm nút ở đầu kênh",
     "date": "2026-12-04"
   },
   "shell": {
