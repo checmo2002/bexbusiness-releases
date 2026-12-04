@@ -1,10 +1,10 @@
 {
   "server": {
-    "version": "1.1.5",
-    "file": "server/1.1.5/server-1.1.5.pack",
-    "sha256": "746d4e0550a2dc5453f447c69c60c633855e707032bb639d9d3f74607d19a366",
-    "size": 3004514,
-    "notes": "Banner chạy ở Trang chủ (tối đa 6 ảnh/GIF, có liên kết); giữ trang Tải app có APK Android của 1.1.4",
+    "version": "1.1.6",
+    "file": "server/1.1.6/server-1.1.6.pack",
+    "sha256": "84c26c97867ed206061f5f688d78b2bfd0b375e3b40c18e91f681a524d8f65a5",
+    "size": 3004621,
+    "notes": "Sửa thanh cuộn ngang thừa trong khung tin nhắn",
     "date": "2026-12-04"
   },
   "shell": {
