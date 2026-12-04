@@ -1,10 +1,10 @@
 {
   "server": {
-    "version": "1.1.8",
-    "file": "server/1.1.8/server-1.1.8.pack",
-    "sha256": "ea790918297ec836925f14c60c8f54c2b10dc64910c7bed54d331e4ab3a79bc8",
-    "size": 3005579,
-    "notes": "Sửa lỗi giao diện cũ bị giữ lại sau khi cập nhật (Cloudflare lưu tạm CSS/JS 4 giờ)",
+    "version": "1.2.0",
+    "file": "server/1.2.0/server-1.2.0.pack",
+    "sha256": "bfa38d3f0f596e25fcd68c6a48d36cefecf2ee7ec4406edef7c6fecb54d1e1d0",
+    "size": 3007607,
+    "notes": "Giao diện gọn hơn: thẻ người dùng hiện đủ tên, đầu kênh một dòng, danh sách thành viên 2 dòng",
     "date": "2026-12-04"
   },
   "shell": {
