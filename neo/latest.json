@@ -1,10 +1,10 @@
 {
   "server": {
-    "version": "1.1.4",
-    "file": "server/1.1.4/server-1.1.4.pack",
-    "sha256": "b28b77d3b5c7f87f7753e4453f95c2a12a06625d1007a1a48ef678e355344768",
-    "size": 3001778,
-    "notes": "Trang Tải app có app Android (APK) để tải về điện thoại",
+    "version": "1.1.5",
+    "file": "server/1.1.5/server-1.1.5.pack",
+    "sha256": "746d4e0550a2dc5453f447c69c60c633855e707032bb639d9d3f74607d19a366",
+    "size": 3004514,
+    "notes": "Banner chạy ở Trang chủ (tối đa 6 ảnh/GIF, có liên kết); giữ trang Tải app có APK Android của 1.1.4",
     "date": "2026-12-04"
   },
   "shell": {
