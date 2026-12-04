@@ -1,10 +1,10 @@
 {
   "server": {
-    "version": "1.1.6",
-    "file": "server/1.1.6/server-1.1.6.pack",
-    "sha256": "84c26c97867ed206061f5f688d78b2bfd0b375e3b40c18e91f681a524d8f65a5",
-    "size": 3004621,
-    "notes": "Sửa thanh cuộn ngang thừa trong khung tin nhắn",
+    "version": "1.1.7",
+    "file": "server/1.1.7/server-1.1.7.pack",
+    "sha256": "854bd966b2d889cf44859c2a83e14a32dae6392ae53d44810159ed75904c10a5",
+    "size": 3005336,
+    "notes": "Báo cho người dùng khi có bản mới, có nút Cập nhật để tải lại giao diện",
     "date": "2026-12-04"
   },
   "shell": {
