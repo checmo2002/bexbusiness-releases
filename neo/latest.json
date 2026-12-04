@@ -1,10 +1,10 @@
 {
   "server": {
-    "version": "1.1.3",
-    "file": "server/1.1.3/server-1.1.3.pack",
-    "sha256": "7899d6a8cc531255e557835e3f812aa7b9817e63980bc118f3da60c7a805b421",
-    "size": 3001056,
-    "notes": "Tóm tắt sáng của Neox báo điểm tắc: chờ duyệt lâu, việc đứng yên",
+    "version": "1.1.4",
+    "file": "server/1.1.4/server-1.1.4.pack",
+    "sha256": "b28b77d3b5c7f87f7753e4453f95c2a12a06625d1007a1a48ef678e355344768",
+    "size": 3001778,
+    "notes": "Trang Tải app có app Android (APK) để tải về điện thoại",
     "date": "2026-12-04"
   },
   "shell": {
