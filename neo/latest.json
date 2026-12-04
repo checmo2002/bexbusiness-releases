@@ -1,10 +1,10 @@
 {
   "server": {
-    "version": "1.3.2",
-    "file": "server/1.3.2/server-1.3.2.pack",
-    "sha256": "36c2c830fb7f6111d049ee9940b329922ee2df44e97cb96d7cf644e7dff6d0ea",
-    "size": 3013263,
-    "notes": "Chấm đỏ thông báo trên Chat, Công việc, Đơn từ, Lịch; tin chưa đọc lưu trên máy chủ",
+    "version": "1.3.3",
+    "file": "server/1.3.3/server-1.3.3.pack",
+    "sha256": "3085db389472b1da9409fdce8e49f92683f7fa597728364c42e0a4aed169a916",
+    "size": 3013759,
+    "notes": "Cột trái hiện đủ mọi mục trên màn hình lớn, chỉ gom vào Thêm khi cửa sổ nhỏ",
     "date": "2026-12-04"
   },
   "shell": {
