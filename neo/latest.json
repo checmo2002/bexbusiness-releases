@@ -1,22 +1,22 @@
 {
   "server": {
-    "version": "1.4.1",
-    "file": "server/1.4.1/server-1.4.1.pack",
-    "sha256": "f8c86264b703917076564ad30a0d04fe53ba6f769be3e056a57d2e4cb0f245e9",
-    "size": 3028606,
-    "notes": "Cho app NeoBusiness mới (Flutter) nối thời gian thực",
-    "date": "2026-12-05"
+    "version": "2.0.0",
+    "file": "server/2.0.0/server-2.0.0.pack",
+    "sha256": "11f85dfbac414051ba2c5f40de80161a3ae325733af21519d48d5635cb34ff92",
+    "size": 3027144,
+    "notes": "NeoBusiness 2.0: máy khách tự chuyển sang app mới; trang Tải app phát app mới",
+    "date": "2026-12-07"
   },
   "shell": {
-    "version": "1.0.0",
+    "version": "2.0.0",
     "parts": [
-      "shell/1.0.0/NeoBusiness-Setup-1.0.0.exe.001",
-      "shell/1.0.0/NeoBusiness-Setup-1.0.0.exe.002",
-      "shell/1.0.0/NeoBusiness-Setup-1.0.0.exe.003"
+      "shell/2.0.0/NeoBusiness-Setup-2.0.0.exe.001",
+      "shell/2.0.0/NeoBusiness-Setup-2.0.0.exe.002",
+      "shell/2.0.0/NeoBusiness-Setup-2.0.0.exe.003"
     ],
-    "sha256": "51a40278fb2f52ba39309313ed8ecc2509448da748ea2189ee5a9454032b8ea2",
-    "size": 113448872,
-    "notes": "NeoBusiness 1.0.0: bản đầu tiên cho nội bộ NEOWORLD",
-    "date": "2026-12-02"
+    "sha256": "5796c11213db6df74bf8c46de04279fd866a633127d45b48b1638981fcd37a41",
+    "size": 113472178,
+    "notes": "NeoBusiness 2.0: máy khách tự chuyển sang app mới; trang Tải app phát app mới",
+    "date": "2026-12-07"
   }
 }
