@@ -1,10 +1,10 @@
 {
   "server": {
-    "version": "2.0.1",
-    "file": "server/2.0.1/server-2.0.1.pack",
-    "sha256": "5e6656d80574808aa43032c8b25be0316c10efc042711813daa697786df24261",
-    "size": 3035959,
-    "notes": "2.0.1: sửa 24 lỗi giao diện tester báo (chấm mốc, ảnh đại diện, bàn phím trên điện thoại, mất mạng, ngày giờ dd/MM, cột kênh chỉ ở Chat, nhật ký tiếng Việt…)",
+    "version": "2.1.0",
+    "file": "server/2.1.0/server-2.1.0.pack",
+    "sha256": "e9acfb21e97eda54ab24c1528a6a6d398416a43375e6f0f451587ef4db959157",
+    "size": 3055717,
+    "notes": "2.1.0: AI biên bản họp — ghi âm phòng thoại/phòng họp, Claude viết biên bản, Neox đăng vào kênh biên-bản-họp (chỉ đọc). Cần nhập khoá Cloudflare Workers AI và Claude API ở Quản lý nền tảng.",
     "date": "2026-12-08"
   },
   "shell": {
